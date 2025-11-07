@@ -1,4 +1,4 @@
-# Modern LMS Platform - Next.js 15 & Sanity CMS
+# Modern Platform - Next.js 15 & Sanity CMS
 
 A modern, feature-rich Learning Management System built with Next.js 15, Sanity CMS, Clerk, and Stripe. Features real-time content updates, course progress tracking, and secure payment processing.
 
@@ -317,17 +317,3 @@ This project was built as part of the [Zero to Full Stack Hero](https://www.papa
 - 🔄 Regular Content Updates
 - 👥 Peer Learning & Networking
 - 📈 Personal Growth Tracking
-
-[Join Zero to Full Stack Hero Today!](https://www.papareact.com/course)
-
-## Support
-
-For support, join our Discord community or email support@example.com
-
-## License
-
-This project is licensed under the MIT License - see the [LICENSE.md](LICENSE.md) file for details
-
----
-
-Built with ❤️ using Next.js, Sanity, Clerk, and Stripe
